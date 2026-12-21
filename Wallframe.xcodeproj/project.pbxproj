@@ -1,0 +1,528 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		018B516019371719E513A8C4 /* StateStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 518EAF88100FA8310ADEDE5E /* StateStoreTests.swift */; };
+		2134B46EB601001C7083D9AE /* WallpaperRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7345D7A2CE3800A60FB0C4CB /* WallpaperRenderer.swift */; };
+		29413804B4B30AC026475DA0 /* CropEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1210084B3522FF4231219B /* CropEditorView.swift */; };
+		2E97BD73D32A1077A41926E8 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E63305F495B344D76557574 /* MenuBarView.swift */; };
+		2EE0C8BD8E926C55C90D4064 /* WallframeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ACD543AAA8DED5F3DABF51E /* WallframeModels.swift */; };
+		42477A1D6EBE5C5EDCD54F57 /* WallpaperRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F63D59AEB51F8C9C80E1D42 /* WallpaperRendererTests.swift */; };
+		53277FA48B6A689DFDC74B2D /* WallframeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FB09D6A75EF656DD1BABC90 /* WallframeModel.swift */; };
+		55B4CDD75C95B1AD79B6B32B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60C49A0B1D9093D7702C7761 /* SettingsView.swift */; };
+		57E8F0B4868B0D0F81E35F0A /* StateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9996145E6DEC19036A8FAB79 /* StateStore.swift */; };
+		7F713ACD23A97321436222B3 /* ImageLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66A6A82BD7B0A436108FE172 /* ImageLibraryService.swift */; };
+		8FABB18EF50B687BD0F82C05 /* WallpaperApplier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B27D7DEE2AB98EE41FEA922 /* WallpaperApplier.swift */; };
+		97DCCC41F07A787B44B25EB8 /* CropGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 550739BF8F3EA52141F09724 /* CropGeometry.swift */; };
+		9A7CFF482FB2C8C44D20F82E /* ThumbnailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BDA0D81FB2BF9DA5EE567A /* ThumbnailService.swift */; };
+		9D115DF080803D1F6C04A9AD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66496F5C6D2706530045F71 /* ContentView.swift */; };
+		9D53E8B5C5D192B3D08B4830 /* CropGeometryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C486118F4905D20F9ED2F27 /* CropGeometryTests.swift */; };
+		A8ACF4E38D3690D05AD0C943 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AF7C71C9062F9F4CC7629BB /* Assets.xcassets */; };
+		AD3A7AB7BB1A47ADE53C1972 /* DisplayService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5339D5CDB9718FC6154A8D9C /* DisplayService.swift */; };
+		C5844D758932E1AE5BF960CD /* WallframeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E878315AC3D5C4AD36D817 /* WallframeApp.swift */; };
+		D44E9FB6F59464FDDE29BEA8 /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15236FECC40BB07B27499B52 /* ColorHex.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D89E11304096FE1EF146F68B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 806F0BF30920C1C3876DE966 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 759ADAECF30BB9FB99F25AEE;
+			remoteInfo = Wallframe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0ACD543AAA8DED5F3DABF51E /* WallframeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallframeModels.swift; sourceTree = "<group>"; };
+		10CBC333CD9A1C87DC316C5C /* WallframeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallframeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15236FECC40BB07B27499B52 /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		1A1210084B3522FF4231219B /* CropEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropEditorView.swift; sourceTree = "<group>"; };
+		2F63D59AEB51F8C9C80E1D42 /* WallpaperRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperRendererTests.swift; sourceTree = "<group>"; };
+		3AF7C71C9062F9F4CC7629BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		518EAF88100FA8310ADEDE5E /* StateStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateStoreTests.swift; sourceTree = "<group>"; };
+		5339D5CDB9718FC6154A8D9C /* DisplayService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayService.swift; sourceTree = "<group>"; };
+		550739BF8F3EA52141F09724 /* CropGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropGeometry.swift; sourceTree = "<group>"; };
+		5FB09D6A75EF656DD1BABC90 /* WallframeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallframeModel.swift; sourceTree = "<group>"; };
+		60C49A0B1D9093D7702C7761 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		66A6A82BD7B0A436108FE172 /* ImageLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLibraryService.swift; sourceTree = "<group>"; };
+		7345D7A2CE3800A60FB0C4CB /* WallpaperRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperRenderer.swift; sourceTree = "<group>"; };
+		8B27D7DEE2AB98EE41FEA922 /* WallpaperApplier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperApplier.swift; sourceTree = "<group>"; };
+		8C486118F4905D20F9ED2F27 /* CropGeometryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropGeometryTests.swift; sourceTree = "<group>"; };
+		9996145E6DEC19036A8FAB79 /* StateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateStore.swift; sourceTree = "<group>"; };
+		9E63305F495B344D76557574 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		B6F2D1CE1C9C7EF3DB4E9C8F /* Wallframe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wallframe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C66496F5C6D2706530045F71 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F0E878315AC3D5C4AD36D817 /* WallframeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallframeApp.swift; sourceTree = "<group>"; };
+		F1BDA0D81FB2BF9DA5EE567A /* ThumbnailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		273C0A7A707463F60D054A43 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C66496F5C6D2706530045F71 /* ContentView.swift */,
+				1A1210084B3522FF4231219B /* CropEditorView.swift */,
+				9E63305F495B344D76557574 /* MenuBarView.swift */,
+				60C49A0B1D9093D7702C7761 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4F2B80759075F4BF769BD5BA = {
+			isa = PBXGroup;
+			children = (
+				D543684603021A0BB5AF413E /* Wallframe */,
+				DF5B014B46F3A1938D9BA204 /* WallframeTests */,
+				E99D7A56CE66D88B6FE0F3A1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5187A6A599AC68B090F5B363 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				550739BF8F3EA52141F09724 /* CropGeometry.swift */,
+				0ACD543AAA8DED5F3DABF51E /* WallframeModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		5305EEB3E0BDEF2735DEA938 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				15236FECC40BB07B27499B52 /* ColorHex.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		806D313FC2AB4B5B0E867CA5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5339D5CDB9718FC6154A8D9C /* DisplayService.swift */,
+				66A6A82BD7B0A436108FE172 /* ImageLibraryService.swift */,
+				9996145E6DEC19036A8FAB79 /* StateStore.swift */,
+				F1BDA0D81FB2BF9DA5EE567A /* ThumbnailService.swift */,
+				8B27D7DEE2AB98EE41FEA922 /* WallpaperApplier.swift */,
+				7345D7A2CE3800A60FB0C4CB /* WallpaperRenderer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D543684603021A0BB5AF413E /* Wallframe */ = {
+			isa = PBXGroup;
+			children = (
+				E527D4FD376D903EC31F6FF7 /* App */,
+				5187A6A599AC68B090F5B363 /* Models */,
+				E6C2E1733E4195D73092A6B4 /* Resources */,
+				806D313FC2AB4B5B0E867CA5 /* Services */,
+				5305EEB3E0BDEF2735DEA938 /* Support */,
+				273C0A7A707463F60D054A43 /* Views */,
+			);
+			path = Wallframe;
+			sourceTree = "<group>";
+		};
+		DF5B014B46F3A1938D9BA204 /* WallframeTests */ = {
+			isa = PBXGroup;
+			children = (
+				8C486118F4905D20F9ED2F27 /* CropGeometryTests.swift */,
+				518EAF88100FA8310ADEDE5E /* StateStoreTests.swift */,
+				2F63D59AEB51F8C9C80E1D42 /* WallpaperRendererTests.swift */,
+			);
+			path = WallframeTests;
+			sourceTree = "<group>";
+		};
+		E527D4FD376D903EC31F6FF7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F0E878315AC3D5C4AD36D817 /* WallframeApp.swift */,
+				5FB09D6A75EF656DD1BABC90 /* WallframeModel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E6C2E1733E4195D73092A6B4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3AF7C71C9062F9F4CC7629BB /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E99D7A56CE66D88B6FE0F3A1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B6F2D1CE1C9C7EF3DB4E9C8F /* Wallframe.app */,
+				10CBC333CD9A1C87DC316C5C /* WallframeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3148CB1117AA65C0324CF87C /* WallframeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59CF909F03CFEBD5AD020617 /* Build configuration list for PBXNativeTarget "WallframeTests" */;
+			buildPhases = (
+				CD78FD9370CFC183BCC09923 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D3CE5723BB0938F6C4B5EB6A /* PBXTargetDependency */,
+			);
+			name = WallframeTests;
+			packageProductDependencies = (
+			);
+			productName = WallframeTests;
+			productReference = 10CBC333CD9A1C87DC316C5C /* WallframeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		759ADAECF30BB9FB99F25AEE /* Wallframe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7D770C6BA44CF41D763345D /* Build configuration list for PBXNativeTarget "Wallframe" */;
+			buildPhases = (
+				37D3DB1464E0678632F6F057 /* Sources */,
+				B8FE369F418172DF39DA986E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Wallframe;
+			packageProductDependencies = (
+			);
+			productName = Wallframe;
+			productReference = B6F2D1CE1C9C7EF3DB4E9C8F /* Wallframe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		806F0BF30920C1C3876DE966 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3148CB1117AA65C0324CF87C = {
+						ProvisioningStyle = Automatic;
+					};
+					759ADAECF30BB9FB99F25AEE = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D33E7519C526801EDDF10243 /* Build configuration list for PBXProject "Wallframe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4F2B80759075F4BF769BD5BA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E99D7A56CE66D88B6FE0F3A1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				759ADAECF30BB9FB99F25AEE /* Wallframe */,
+				3148CB1117AA65C0324CF87C /* WallframeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8FE369F418172DF39DA986E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8ACF4E38D3690D05AD0C943 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37D3DB1464E0678632F6F057 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D44E9FB6F59464FDDE29BEA8 /* ColorHex.swift in Sources */,
+				9D115DF080803D1F6C04A9AD /* ContentView.swift in Sources */,
+				29413804B4B30AC026475DA0 /* CropEditorView.swift in Sources */,
+				97DCCC41F07A787B44B25EB8 /* CropGeometry.swift in Sources */,
+				AD3A7AB7BB1A47ADE53C1972 /* DisplayService.swift in Sources */,
+				7F713ACD23A97321436222B3 /* ImageLibraryService.swift in Sources */,
+				2E97BD73D32A1077A41926E8 /* MenuBarView.swift in Sources */,
+				55B4CDD75C95B1AD79B6B32B /* SettingsView.swift in Sources */,
+				57E8F0B4868B0D0F81E35F0A /* StateStore.swift in Sources */,
+				9A7CFF482FB2C8C44D20F82E /* ThumbnailService.swift in Sources */,
+				C5844D758932E1AE5BF960CD /* WallframeApp.swift in Sources */,
+				53277FA48B6A689DFDC74B2D /* WallframeModel.swift in Sources */,
+				2EE0C8BD8E926C55C90D4064 /* WallframeModels.swift in Sources */,
+				8FABB18EF50B687BD0F82C05 /* WallpaperApplier.swift in Sources */,
+				2134B46EB601001C7083D9AE /* WallpaperRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD78FD9370CFC183BCC09923 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D53E8B5C5D192B3D08B4830 /* CropGeometryTests.swift in Sources */,
+				018B516019371719E513A8C4 /* StateStoreTests.swift in Sources */,
+				42477A1D6EBE5C5EDCD54F57 /* WallpaperRendererTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D3CE5723BB0938F6C4B5EB6A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 759ADAECF30BB9FB99F25AEE /* Wallframe */;
+			targetProxy = D89E11304096FE1EF146F68B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		185E59F538343281D1EA626D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		19EF96B855D4124A3811A034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wallframe.WallframeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wallframe.app/Contents/MacOS/Wallframe";
+			};
+			name = Debug;
+		};
+		1DCB8DEF7C7485C0C9DA0B8B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wallframe.WallframeTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wallframe.app/Contents/MacOS/Wallframe";
+			};
+			name = Release;
+		};
+		409B95F731CB8A14B0CC4E78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		815CAACD28E394EFB28605E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Wallframe;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Wallframe contributors";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wallframe.Wallframe;
+				PRODUCT_NAME = Wallframe;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9D79565E5870BFB844D05886 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Wallframe;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Wallframe contributors";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.wallframe.Wallframe;
+				PRODUCT_NAME = Wallframe;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		59CF909F03CFEBD5AD020617 /* Build configuration list for PBXNativeTarget "WallframeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19EF96B855D4124A3811A034 /* Debug */,
+				1DCB8DEF7C7485C0C9DA0B8B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D33E7519C526801EDDF10243 /* Build configuration list for PBXProject "Wallframe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				409B95F731CB8A14B0CC4E78 /* Debug */,
+				185E59F538343281D1EA626D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E7D770C6BA44CF41D763345D /* Build configuration list for PBXNativeTarget "Wallframe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D79565E5870BFB844D05886 /* Debug */,
+				815CAACD28E394EFB28605E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 806F0BF30920C1C3876DE966 /* Project object */;
+}
