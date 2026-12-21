@@ -12,6 +12,9 @@ enum CropGeometry {
         imageSize: CGSize,
         canvasSize: CGSize
     ) -> CropTransform {
+        // A display can briefly have no drawable area during a layout change.
+        guard imageSize.width > 0, imageSize.height > 0,
+              canvasSize.width > 0, canvasSize.height > 0 else { return .centered }
         let zoom = max(1, min(transform.zoom, 4))
         let scale = fillScale(imageSize: imageSize, canvasSize: canvasSize) * zoom
         guard scale > 0 else { return .centered }

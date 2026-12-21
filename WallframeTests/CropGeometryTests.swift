@@ -56,4 +56,14 @@ final class CropGeometryTests: XCTestCase {
         XCTAssertEqual(low.zoom, 1)
         XCTAssertEqual(high.zoom, 4)
     }
+
+    func testEmptyImageOrCanvasDoesNotLeaveAPartialCrop() {
+        let size = CGSize(width: 1920, height: 1080)
+        let empty = [CGSize.zero, CGSize(width: 0, height: 5), CGSize(width: 8, height: 0)]
+        let crop = CropTransform(focalX: 0.9, focalY: 0.2, zoom: 2)
+        for invalid in empty {
+            XCTAssertEqual(CropGeometry.clamped(crop, imageSize: invalid, canvasSize: size), .centered)
+            XCTAssertEqual(CropGeometry.clamped(crop, imageSize: size, canvasSize: invalid), .centered)
+        }
+    }
 }
